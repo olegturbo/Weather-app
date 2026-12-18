@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Current weather for any city: temperature, humidity, wind, pressure, UV index and visibility."
+    />
+    <title>Weather App</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="root">
+        <div class="loader" role="status" aria-label="Loading"></div>
+      </div>
+
+      <div class="popup" id="popup">
+        <form method="get" class="form" id="form">
+          <div class="form-group">
+            <input
+              type="text"
+              name="city"
+              class="form-input"
+              id="text-input"
+              placeholder="London"
+              aria-label="City name"
+              autocomplete="off"
+              required
+            />
+            <input
+              type="submit"
+              class="form-submit"
+              id="submit-button"
+              value="OK"
+            />
+          </div>
+          <p class="form-error" id="form-error" role="alert"></p>
+        </form>
+
+        <button type="button" class="popup-close" id="close" aria-label="Close">
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
